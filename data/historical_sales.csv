@@ -1,0 +1,5 @@
+date,product_id,category,quantity_sold,stock_level
+2025-01-01,P001,Sneakers,10,15
+2025-01-02,P001,Sneakers,8,12
+2025-01-01,P002,Jacket,5,8
+2025-01-02,P002,Jacket,7,10

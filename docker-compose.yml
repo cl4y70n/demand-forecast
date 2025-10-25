@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  demand-forecast:
+    build: .
+    container_name: demand-forecast
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    restart: unless-stopped
